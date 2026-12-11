@@ -1,0 +1,32 @@
+stage=ts_compaction strategy=train_time_compaction ts=10 mode=online
+epoch=1/30 phase=dense train_loss=0.336068 val_accuracy=0.977833 lr=1 train_s=8.8676 validation_s=0.6386 parameters=61728
+epoch=2/30 phase=dense train_loss=0.061125 val_accuracy=0.985667 lr=1 train_s=8.5165 validation_s=0.6058 parameters=61728
+epoch=3/30 phase=dense train_loss=0.043424 val_accuracy=0.986000 lr=1 train_s=8.5971 validation_s=0.5896 parameters=61728
+epoch=4/30 phase=dense train_loss=0.034044 val_accuracy=0.985333 lr=1 train_s=8.7442 validation_s=0.5714 parameters=61728
+epoch=5/30 phase=dense train_loss=0.029128 val_accuracy=0.983500 lr=1 train_s=8.6252 validation_s=0.5843 parameters=61728
+epoch=6/30 phase=dense train_loss=0.023003 val_accuracy=0.988333 lr=1 train_s=8.4364 validation_s=0.6015 parameters=61728
+epoch=7/30 phase=dense train_loss=0.020646 val_accuracy=0.989833 lr=1 train_s=8.5268 validation_s=0.5922 parameters=61728
+epoch=8/30 phase=dense train_loss=0.016818 val_accuracy=0.986833 lr=1 train_s=8.5597 validation_s=0.5966 parameters=61728
+epoch=9/30 phase=dense train_loss=0.014419 val_accuracy=0.988833 lr=1 train_s=8.4529 validation_s=0.5990 parameters=61728
+epoch=10/30 phase=dense train_loss=0.013972 val_accuracy=0.990500 lr=1 train_s=8.6498 validation_s=0.6182 parameters=61728
+transition_after_epoch=10 first_compact_epoch=11 strategy=train_time_compaction channel_sparsity=0.72727273 mask_source_run_id=retain3_seed3_online_ts10 mask_sha256=d4ebc07e2d611f908d28bf98e5d2c931aeefb7643abfd67f94e3e01c7c87fee8 parameters_before=61728 projected_parameters_after=26296 actual_parameters_after=26296 flops_before=833040.0 projected_flops_after=116040.0
+epoch=11/30 phase=compact train_loss=0.163319 val_accuracy=0.972333 lr=1 train_s=8.5374 validation_s=0.5794 parameters=26296
+epoch=12/30 phase=compact train_loss=0.084637 val_accuracy=0.978000 lr=1 train_s=8.6145 validation_s=0.6028 parameters=26296
+epoch=13/30 phase=compact train_loss=0.066115 val_accuracy=0.979333 lr=1 train_s=8.5834 validation_s=0.5750 parameters=26296
+epoch=14/30 phase=compact train_loss=0.057453 val_accuracy=0.977333 lr=1 train_s=8.7018 validation_s=0.5915 parameters=26296
+epoch=15/30 phase=compact train_loss=0.050932 val_accuracy=0.982000 lr=1 train_s=8.6784 validation_s=0.5887 parameters=26296
+epoch=16/30 phase=compact train_loss=0.045732 val_accuracy=0.980333 lr=1 train_s=8.6093 validation_s=0.6004 parameters=26296
+epoch=17/30 phase=compact train_loss=0.042058 val_accuracy=0.984000 lr=1 train_s=8.6780 validation_s=0.5951 parameters=26296
+epoch=18/30 phase=compact train_loss=0.038044 val_accuracy=0.980333 lr=1 train_s=8.5815 validation_s=0.5945 parameters=26296
+epoch=19/30 phase=compact train_loss=0.035303 val_accuracy=0.981667 lr=1 train_s=8.6416 validation_s=0.5882 parameters=26296
+epoch=20/30 phase=compact train_loss=0.032937 val_accuracy=0.983833 lr=1 train_s=8.4907 validation_s=0.5912 parameters=26296
+epoch=21/30 phase=compact train_loss=0.030372 val_accuracy=0.985167 lr=1 train_s=8.4166 validation_s=0.5936 parameters=26296
+epoch=22/30 phase=compact train_loss=0.029824 val_accuracy=0.985833 lr=1 train_s=8.5739 validation_s=0.5992 parameters=26296
+epoch=23/30 phase=compact train_loss=0.027552 val_accuracy=0.985167 lr=1 train_s=8.4849 validation_s=0.6033 parameters=26296
+epoch=24/30 phase=compact train_loss=0.025610 val_accuracy=0.984667 lr=1 train_s=8.5894 validation_s=0.5905 parameters=26296
+epoch=25/30 phase=compact train_loss=0.024982 val_accuracy=0.983167 lr=1 train_s=8.5326 validation_s=0.6047 parameters=26296
+epoch=26/30 phase=compact train_loss=0.024195 val_accuracy=0.983667 lr=1 train_s=8.3630 validation_s=0.6048 parameters=26296
+epoch=27/30 phase=compact train_loss=0.022399 val_accuracy=0.983333 lr=1 train_s=8.6870 validation_s=0.5936 parameters=26296
+epoch=28/30 phase=compact train_loss=0.021436 val_accuracy=0.984500 lr=1 train_s=8.5709 validation_s=0.5989 parameters=26296
+epoch=29/30 phase=compact train_loss=0.020435 val_accuracy=0.985000 lr=1 train_s=8.5696 validation_s=0.5982 parameters=26296
+epoch=30/30 phase=compact train_loss=0.020281 val_accuracy=0.984500 lr=1 train_s=8.7312 validation_s=0.5872 parameters=26296

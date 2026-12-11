@@ -1,0 +1,32 @@
+stage=dense_multi_retention_detection ts=None mode=None
+dense_seed3 epoch 1/30 train_loss=0.3361 val_acc=0.9778 train_s=8.5
+dense_seed3 epoch 2/30 train_loss=0.0611 val_acc=0.9857 train_s=8.4
+dense_seed3 epoch 3/30 train_loss=0.0434 val_acc=0.9860 train_s=8.5
+dense_seed3 epoch 4/30 train_loss=0.0340 val_acc=0.9853 train_s=8.5
+dense_seed3 epoch 5/30 train_loss=0.0291 val_acc=0.9835 train_s=8.4
+dense_seed3 epoch 6/30 train_loss=0.0230 val_acc=0.9883 train_s=8.6
+dense_seed3 epoch 7/30 train_loss=0.0206 val_acc=0.9898 train_s=8.6
+dense_seed3 epoch 8/30 train_loss=0.0168 val_acc=0.9868 train_s=8.8
+dense_seed3 epoch 9/30 train_loss=0.0144 val_acc=0.9888 train_s=8.6
+stage=dense_multi_retention_detection detected_tm=9 epsilon=0.1 mask_window=5
+dense_seed3 epoch 10/30 train_loss=0.0140 val_acc=0.9905 train_s=8.6
+dense_seed3 epoch 11/30 train_loss=0.0125 val_acc=0.9895 train_s=8.5
+dense_seed3 epoch 12/30 train_loss=0.0115 val_acc=0.9885 train_s=8.6
+dense_seed3 epoch 13/30 train_loss=0.0102 val_acc=0.9903 train_s=8.6
+dense_seed3 epoch 14/30 train_loss=0.0104 val_acc=0.9913 train_s=8.6
+dense_seed3 epoch 15/30 train_loss=0.0090 val_acc=0.9900 train_s=8.6
+dense_seed3 epoch 16/30 train_loss=0.0091 val_acc=0.9910 train_s=8.5
+dense_seed3 epoch 17/30 train_loss=0.0085 val_acc=0.9897 train_s=8.6
+dense_seed3 epoch 18/30 train_loss=0.0076 val_acc=0.9927 train_s=8.4
+dense_seed3 epoch 19/30 train_loss=0.0080 val_acc=0.9912 train_s=8.5
+dense_seed3 epoch 20/30 train_loss=0.0068 val_acc=0.9913 train_s=8.6
+dense_seed3 epoch 21/30 train_loss=0.0068 val_acc=0.9908 train_s=8.5
+dense_seed3 epoch 22/30 train_loss=0.0074 val_acc=0.9910 train_s=8.4
+dense_seed3 epoch 23/30 train_loss=0.0071 val_acc=0.9908 train_s=8.5
+dense_seed3 epoch 24/30 train_loss=0.0072 val_acc=0.9915 train_s=8.7
+dense_seed3 epoch 25/30 train_loss=0.0065 val_acc=0.9902 train_s=8.6
+dense_seed3 epoch 26/30 train_loss=0.0062 val_acc=0.9913 train_s=8.3
+dense_seed3 epoch 27/30 train_loss=0.0064 val_acc=0.9890 train_s=8.5
+dense_seed3 epoch 28/30 train_loss=0.0068 val_acc=0.9910 train_s=8.6
+dense_seed3 epoch 29/30 train_loss=0.0063 val_acc=0.9913 train_s=8.6
+dense_seed3 epoch 30/30 train_loss=0.0066 val_acc=0.9903 train_s=8.4

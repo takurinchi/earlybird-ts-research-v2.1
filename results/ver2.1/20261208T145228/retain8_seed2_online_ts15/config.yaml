@@ -1,0 +1,106 @@
+project:
+  name: earlybird-ts-research
+  seed: 2
+  device: auto
+experiment:
+  epochs: 30
+  model:
+    factory: models.mnist_lenet:create_lenet_bn
+    kwargs:
+      num_classes: 10
+  output_root: "C:\\Users\\\u95A2\u672C\u3000\u5DE7\\Documents\\Codex\\2026-10-26\\\
+    ko\\outputs\\earlybird-ts-research-v2.0\\outputs\\ver2.1\\20261208T145228"
+  dataset: MNIST
+  architecture_candidate:
+  - LeNet
+  - VGG16
+  - PreResNet101
+  mode: train_time_compaction
+data:
+  loader_factory: data.mnist:create_loaders
+  kwargs:
+    batch_size: 64
+  root: .cache/mnist
+training:
+  optimizer: Adadelta
+  learning_rate: 1.0
+  rho: 0.9
+  eps: 1.0e-06
+  weight_decay: 0.0001
+  lr_schedule:
+    enabled: false
+    milestones:
+    - 80
+    - 120
+    gamma: 0.1
+pruning:
+  method: structured_channel_bn_l1
+  selected_ratio: 0.19999999999999996
+  candidate_ratios:
+  - 0.1
+  - 0.2
+  - 0.3
+  - 0.4
+  - 0.5
+  - 0.6
+  - 0.7
+  - 0.8
+  - 0.9
+  min_channels_per_layer: 1
+  empty_layer_policy: restore_max_abs_gamma_first_index_on_tie
+earlybird:
+  mask_generator: bn_channel_masks
+  distance: normalized_hamming
+  epsilon: 0.1
+  mask_window: 5
+comparison:
+  strategies:
+  - train_time_compaction
+  information_modes:
+  - online
+  - posthoc
+ts:
+  offsets:
+  - -10
+  - -5
+  - 0
+  - 5
+  - 10
+  boundary_policy: clamp_to_1_through_epochs_minus_1
+compaction:
+  optimizer_state: migrate_adadelta_state
+  scheduler: preserve_global_epoch
+reproducibility:
+  deterministic: true
+runtime:
+  require_cuda: true
+measurement:
+  validation_frequency_epochs: 1
+  epoch_log_frequency_epochs: 1
+  test_evaluation: once_after_training
+  evaluation:
+    labels:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    input_shape:
+    - 1
+    - 1
+    - 32
+    - 32
+    inference_batch_size: 1
+    warmup: 10
+    repeats: 100
+    checkpoint_format: torch_state_dict
+  checkpoint_policy:
+    initial: true
+    final: true
+    transition: false
+  speed_reporting: elapsed_seconds_only_no_speedup
